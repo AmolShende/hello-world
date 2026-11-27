@@ -13,9 +13,5 @@
 <h1> Jai Shree Ram </h1>
 <h1> Testing for DevOps </h1>
 <h1> DevOps Weekend Batch 21062025 -Saturday </h1>
-<h1> DevOps Evening 8.30 PM batch Jenkins Project 1 </h1>
-<h1> All DevOps class students are very sincier and studies </h1>
-<h1> DevOps Afternoon batch </h1>
-<h1> Pranav-Salman-Shital </h1>
 <h1> Jai Shree Hanuman </h1>
-
+<h1> DevOps July 2026 offline batch </h1>
